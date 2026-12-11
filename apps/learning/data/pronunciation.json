@@ -1,0 +1,213 @@
+[
+ {
+  "phoneme": "θ",
+  "words": [
+   "think",
+   "three",
+   "thank",
+   "month",
+   "healthy"
+  ],
+  "confusions": {
+   "think": [
+    "sink",
+    "tink",
+    "fink"
+   ],
+   "three": [
+    "tree",
+    "free",
+    "sree"
+   ],
+   "thank": [
+    "tank",
+    "sank"
+   ],
+   "month": [
+    "mons",
+    "monts"
+   ],
+   "healthy": [
+    "helsy",
+    "healty"
+   ]
+  },
+  "tip": {
+   "uz": "Til uchini yuqori tishlar orasiga yengil qo‘ying va havoni puflang. /s/ yoki /t/ demang.",
+   "ru": "Кончик языка слегка между зубами, выдыхайте воздух. Не заменяйте на /s/ или /t/.",
+   "en": "Put the tip of your tongue lightly between your teeth and blow air. Don’t replace it with /s/ or /t/."
+  }
+ },
+ {
+  "phoneme": "ð",
+  "words": [
+   "this",
+   "mother",
+   "weather",
+   "they",
+   "breathe"
+  ],
+  "confusions": {
+   "this": [
+    "dis",
+    "zis"
+   ],
+   "mother": [
+    "moder",
+    "mozer"
+   ],
+   "weather": [
+    "wezzer",
+    "wedder"
+   ],
+   "they": [
+    "day",
+    "zey"
+   ],
+   "breathe": [
+    "breed",
+    "breeze"
+   ]
+  },
+  "tip": {
+   "uz": "Til tishlar orasida, lekin ovoz bilan (tomoq titraydi). /d/ yoki /z/ ga aylantirmang.",
+   "ru": "Язык между зубами, но со звонкостью (горло вибрирует). Не превращайте в /d/ или /z/.",
+   "en": "Tongue between the teeth, but voiced (your throat vibrates). Don’t turn it into /d/ or /z/."
+  }
+ },
+ {
+  "phoneme": "w",
+  "words": [
+   "west",
+   "wine",
+   "wet",
+   "world",
+   "week"
+  ],
+  "confusions": {
+   "west": [
+    "vest"
+   ],
+   "wine": [
+    "vine"
+   ],
+   "wet": [
+    "vet"
+   ],
+   "world": [
+    "vorld"
+   ],
+   "week": [
+    "veek"
+   ]
+  },
+  "tip": {
+   "uz": "Lablarni dumaloq qilib oldinga cho‘zing. Pastki labni tishga tegizmang — aks holda /v/ chiqadi.",
+   "ru": "Округлите губы и вытяните вперёд. Не касайтесь нижней губой зубов — иначе получится /v/.",
+   "en": "Round your lips and push them forward. Don’t touch your teeth with your lower lip, or it becomes /v/."
+  }
+ },
+ {
+  "phoneme": "æ",
+  "words": [
+   "cat",
+   "bad",
+   "man",
+   "apple",
+   "black"
+  ],
+  "confusions": {
+   "cat": [
+    "cut",
+    "cet"
+   ],
+   "bad": [
+    "bed",
+    "bud"
+   ],
+   "man": [
+    "men"
+   ],
+   "apple": [
+    "epple"
+   ],
+   "black": [
+    "block",
+    "bleck"
+   ]
+  },
+  "tip": {
+   "uz": "Og‘izni keng oching, jag‘ni pastga tushiring. /e/ va /ʌ/ orasidagi ochiq tovush.",
+   "ru": "Широко откройте рот, опустите челюсть. Открытый звук между /e/ и /ʌ/.",
+   "en": "Open your mouth wide and drop your jaw. It is an open sound between /e/ and /ʌ/."
+  }
+ },
+ {
+  "phoneme": "iː / ɪ",
+  "words": [
+   "ship",
+   "sheep",
+   "live",
+   "leave",
+   "fill"
+  ],
+  "confusions": {
+   "ship": [
+    "sheep"
+   ],
+   "sheep": [
+    "ship"
+   ],
+   "live": [
+    "leave"
+   ],
+   "leave": [
+    "live"
+   ],
+   "fill": [
+    "feel"
+   ]
+  },
+  "tip": {
+   "uz": "/iː/ cho‘ziq va tarang, /ɪ/ qisqa va bo‘sh. Juft so‘zlarni ketma-ket aytib mashq qiling.",
+   "ru": "/iː/ долгий и напряжённый, /ɪ/ короткий и расслабленный. Тренируйтесь на парах слов.",
+   "en": "/iː/ is long and tense, /ɪ/ is short and relaxed. Practise the pairs one after another."
+  }
+ },
+ {
+  "phoneme": "ŋ",
+  "words": [
+   "sing",
+   "long",
+   "thinking",
+   "young",
+   "morning"
+  ],
+  "confusions": {
+   "sing": [
+    "sin",
+    "sink"
+   ],
+   "long": [
+    "lon",
+    "lonk"
+   ],
+   "thinking": [
+    "thinkin",
+    "sinking"
+   ],
+   "young": [
+    "yun",
+    "yunk"
+   ],
+   "morning": [
+    "mornin"
+   ]
+  },
+  "tip": {
+   "uz": "Tilning orqa qismi tanglayga tegadi, havo burundan chiqadi. Oxiriga /g/ yoki /k/ qo‘shmang.",
+   "ru": "Задняя часть языка касается нёба, воздух выходит через нос. Не добавляйте /g/ или /k/ в конце.",
+   "en": "The back of the tongue touches the soft palate and air goes through the nose. Don’t add /g/ or /k/."
+  }
+ }
+]

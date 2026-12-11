@@ -1,0 +1,312 @@
+{
+ "items": [
+  {
+   "id": "p-a1-1",
+   "level": "A1",
+   "skill": "grammar",
+   "prompt": "She ___ a teacher.",
+   "choices": [
+    "am",
+    "is",
+    "are"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "p-a1-2",
+   "level": "A1",
+   "skill": "vocabulary",
+   "prompt": "You use this to write: a ___.",
+   "choices": [
+    "pen",
+    "cup",
+    "shoe"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "p-a1-3",
+   "level": "A1",
+   "skill": "grammar",
+   "prompt": "There ___ two books on the table.",
+   "choices": [
+    "is",
+    "be",
+    "are"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "p-a1-4",
+   "level": "A1",
+   "skill": "reading",
+   "context": "Tom gets up at seven. He has tea and goes to work by bus.",
+   "prompt": "How does Tom go to work?",
+   "choices": [
+    "By car",
+    "By bus",
+    "On foot"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "p-a2-1",
+   "level": "A2",
+   "skill": "grammar",
+   "prompt": "We ___ to the cinema last night.",
+   "choices": [
+    "go",
+    "went",
+    "have gone"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "p-a2-2",
+   "level": "A2",
+   "skill": "vocabulary",
+   "prompt": "The opposite of “cheap” is ___.",
+   "choices": [
+    "expensive",
+    "empty",
+    "early"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "p-a2-3",
+   "level": "A2",
+   "skill": "grammar",
+   "prompt": "My brother is ___ than me.",
+   "choices": [
+    "tall",
+    "more tall",
+    "taller"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "p-a2-4",
+   "level": "A2",
+   "skill": "reading",
+   "context": "The shop is closed on Mondays. On other days it opens at nine and closes at six.",
+   "prompt": "When can you buy something at 10 a.m.?",
+   "choices": [
+    "Only on Mondays",
+    "From Tuesday to Sunday",
+    "Never"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "p-b1-1",
+   "level": "B1",
+   "skill": "grammar",
+   "prompt": "I ___ in Tashkent since 2019.",
+   "choices": [
+    "live",
+    "have lived",
+    "am living"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "p-b1-2",
+   "level": "B1",
+   "skill": "vocabulary",
+   "prompt": "Could you ___ me a favour?",
+   "choices": [
+    "make",
+    "do",
+    "give"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "p-b1-3",
+   "level": "B1",
+   "skill": "grammar",
+   "prompt": "If it rains tomorrow, we ___ at home.",
+   "choices": [
+    "stay",
+    "will stay",
+    "would stay"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "p-b1-4",
+   "level": "B1",
+   "skill": "reading",
+   "context": "Although the course was free, only a few people signed up because it started at 7 a.m.",
+   "prompt": "Why did few people join?",
+   "choices": [
+    "It was expensive.",
+    "The time was inconvenient.",
+    "It was cancelled."
+   ],
+   "correct": 1
+  },
+  {
+   "id": "p-b2-1",
+   "level": "B2",
+   "skill": "grammar",
+   "prompt": "By the time we arrived, the film ___.",
+   "choices": [
+    "already started",
+    "has already started",
+    "had already started"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "p-b2-2",
+   "level": "B2",
+   "skill": "vocabulary",
+   "prompt": "The new policy had a significant ___ on prices.",
+   "choices": [
+    "effect",
+    "affect",
+    "access"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "p-b2-3",
+   "level": "B2",
+   "skill": "grammar",
+   "prompt": "I wish I ___ more time to practise.",
+   "choices": [
+    "have",
+    "had",
+    "will have"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "p-b2-4",
+   "level": "B2",
+   "skill": "reading",
+   "context": "Critics argue that the bridge, while elegant, does little to ease congestion, which was its main purpose.",
+   "prompt": "What do critics mainly say?",
+   "choices": [
+    "It looks bad.",
+    "It fails at its main aim.",
+    "It was too cheap."
+   ],
+   "correct": 1
+  },
+  {
+   "id": "p-c1-1",
+   "level": "C1",
+   "skill": "grammar",
+   "prompt": "Not only ___ late, but he also forgot the documents.",
+   "choices": [
+    "he arrived",
+    "did he arrive",
+    "he did arrive"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "p-c1-2",
+   "level": "C1",
+   "skill": "vocabulary",
+   "prompt": "The results were ___ : no clear conclusion could be drawn.",
+   "choices": [
+    "inconclusive",
+    "indifferent",
+    "inevitable"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "p-c1-3",
+   "level": "C1",
+   "skill": "grammar",
+   "prompt": "Had I known about the delay, I ___ a later train.",
+   "choices": [
+    "would take",
+    "would have taken",
+    "had taken"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "p-c1-4",
+   "level": "C1",
+   "skill": "reading",
+   "context": "The report stops short of blaming the council, but it hardly reads as an endorsement.",
+   "prompt": "What is the report’s attitude to the council?",
+   "choices": [
+    "Openly hostile",
+    "Quietly critical",
+    "Fully supportive"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "p-c2-1",
+   "level": "C2",
+   "skill": "vocabulary",
+   "prompt": "Her argument was so ___ that even sceptics were persuaded.",
+   "choices": [
+    "cogent",
+    "tenuous",
+    "spurious"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "p-c2-2",
+   "level": "C2",
+   "skill": "grammar",
+   "prompt": "Little ___ that the decision would cost him his job.",
+   "choices": [
+    "he realised",
+    "did he realise",
+    "he did realise"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "p-c2-3",
+   "level": "C2",
+   "skill": "reading",
+   "context": "His praise of the plan was so lavish that colleagues suspected he was being ironic.",
+   "prompt": "Why were colleagues suspicious?",
+   "choices": [
+    "The praise seemed excessive.",
+    "He disliked colleagues.",
+    "The plan was secret."
+   ],
+   "correct": 0
+  }
+ ],
+ "cefrToBand": {
+  "A1": [
+   2.5,
+   3.5
+  ],
+  "A2": [
+   3.5,
+   4
+  ],
+  "B1": [
+   4.5,
+   5.5
+  ],
+  "B2": [
+   5.5,
+   6.5
+  ],
+  "C1": [
+   7,
+   8
+  ],
+  "C2": [
+   8,
+   9
+  ]
+ }
+}

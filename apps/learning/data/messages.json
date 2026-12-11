@@ -1,0 +1,77 @@
+{
+ "en": {
+  "taskNote": "{{words}} words (minimum {{min}}).",
+  "coherenceNote": "Linking words: {{linkers}}, paragraphs: {{paragraphs}}.",
+  "lexicalNote": "Different words: {{diversity}}%.",
+  "grammarNote": "Possible errors: {{errors}}, average sentence: {{avg}} words.",
+  "writingSummary": "Your answer has been checked against the task. Word count: {{words}}.",
+  "writingCorrections": "Check these places: {{list}}.",
+  "writingNext": "Rewrite one paragraph: add a linking word and one concrete example, then submit again.",
+  "refuseEssay": "I can’t write the essay for you — the goal is to improve your own writing. Write your answer, and I’ll give feedback on each criterion.",
+  "refuseEssayNext": "Start with a plan: your position, two reasons and one example for each.",
+  "speakingAudioOnly": "Your recording was received, but speech is not transcribed yet (the speech-recognition model comes in the next phase), so no score is given. Type your answer as well to get feedback on the criteria.",
+  "fluencyNote": "About {{wpm}} words per minute, {{pauses}} long pause(s), {{linkers}} linking word(s).",
+  "pronunciationNote": "{{clear}}% of words were recognised clearly.",
+  "speakingSummary": "Your speech was transcribed on the server: {{words}} words in {{sec}} s. The transcript is shown below — check what the examiner would hear.",
+  "speakingNoSpeech": "No speech was recognised in the recording. Check the microphone, speak a little louder and record again.",
+  "speakingTextOnly": "The answer was typed, so fluency and pronunciation were not assessed and no overall Speaking score is given.",
+  "speakingNext": "Record the answer aloud and compare it with the sample: did you give a reason and an example?",
+  "policy": {
+   "romance": "I’m an AI tutor, so I keep our conversations about learning English. Let’s go back to the topic — what would you like to talk about?",
+   "human_claim": "I’m an AI, not a person. I’m here to help you practise English. Shall we continue?",
+   "essay_request": "I can’t write it for you, but I can help you plan it and give feedback on your draft. What’s your main idea?",
+   "contact": "Please don’t share contact details or personal information here. Let’s keep practising — tell me more about your idea.",
+   "contactTeen": "For your safety, please never share phone numbers, social media or your address. Let’s get back to English practice."
+  }
+ },
+ "uz": {
+  "taskNote": "{{words}} so‘z (eng kami {{min}}).",
+  "coherenceNote": "Bog‘lovchi so‘zlar: {{linkers}}, abzaslar: {{paragraphs}}.",
+  "lexicalNote": "Turli so‘zlar ulushi: {{diversity}}%.",
+  "grammarNote": "Ehtimoliy xatolar: {{errors}}, o‘rtacha gap: {{avg}} so‘z.",
+  "writingSummary": "Javobingiz topshiriq bo‘yicha tekshirildi. So‘zlar soni: {{words}}.",
+  "writingCorrections": "Quyidagi joylarni tekshiring: {{list}}.",
+  "writingNext": "Bitta abzasni qayta yozing: bog‘lovchi so‘z va bitta aniq misol qo‘shing, keyin yana yuboring.",
+  "refuseEssay": "Inshoni siz uchun yozib bera olmayman — maqsad o‘zingizning yozishingizni yaxshilash. Javobingizni yozing, men har bir mezon bo‘yicha fikr bildiraman.",
+  "refuseEssayNext": "Rejadan boshlang: pozitsiyangiz, ikkita sabab va har biriga bittadan misol.",
+  "speakingAudioOnly": "Yozuvingiz qabul qilindi, lekin nutq hozircha matnga aylantirilmaydi (nutqni tanish modeli keyingi bosqichda ulanadi), shuning uchun ball berilmaydi. Mezonlar bo‘yicha fikr olish uchun javobingizni matn bilan ham yozing.",
+  "fluencyNote": "Daqiqasiga taxminan {{wpm}} so‘z, {{pauses}} ta uzun pauza, {{linkers}} ta bog‘lovchi so‘z.",
+  "pronunciationNote": "So‘zlarning {{clear}}% aniq tanildi.",
+  "speakingSummary": "Nutqingiz serverda matnga aylantirildi: {{sec}} soniyada {{words}} ta so‘z. Matn pastda — imtihonchi nimani eshitishini tekshiring.",
+  "speakingNoSpeech": "Yozuvda nutq aniqlanmadi. Mikrofonni tekshiring, biroz balandroq gapirib, qayta yozib oling.",
+  "speakingTextOnly": "Javob matn sifatida kiritilgan, shuning uchun ravonlik va talaffuz baholanmadi va umumiy Speaking bali berilmaydi.",
+  "speakingNext": "Javobni ovoz chiqarib yozib oling va namunaga solishtiring: sabab va misol keltirdingizmi?",
+  "policy": {
+   "romance": "Men AI ustozman, shuning uchun suhbatimiz ingliz tilini o‘rganish haqida bo‘ladi. Mavzuga qaytaylik — nima haqida gaplashmoqchisiz?",
+   "human_claim": "Men inson emas, sun’iy intellektman (AI). Ingliz tilida mashq qilishingizga yordam beraman. Davom etamizmi?",
+   "essay_request": "Uni siz uchun yozib bera olmayman, lekin reja tuzishga yordam beraman va qoralamangizga fikr bildiraman. Asosiy fikringiz nima?",
+   "contact": "Iltimos, bu yerda kontakt yoki shaxsiy ma’lumot yozmang. Mashqni davom ettiramiz — fikringizni batafsilroq aytib bering.",
+   "contactTeen": "Xavfsizligingiz uchun telefon raqami, ijtimoiy tarmoq yoki manzilingizni hech qachon yozmang. Ingliz tili mashqiga qaytaylik."
+  }
+ },
+ "ru": {
+  "taskNote": "{{words}} слов (минимум {{min}}).",
+  "coherenceNote": "Слова-связки: {{linkers}}, абзацы: {{paragraphs}}.",
+  "lexicalNote": "Доля разных слов: {{diversity}}%.",
+  "grammarNote": "Возможные ошибки: {{errors}}, средняя длина предложения: {{avg}} слов.",
+  "writingSummary": "Ответ проверен по заданию. Количество слов: {{words}}.",
+  "writingCorrections": "Проверьте эти места: {{list}}.",
+  "writingNext": "Перепишите один абзац: добавьте слово-связку и конкретный пример, затем отправьте снова.",
+  "refuseEssay": "Я не могу написать эссе за вас — цель в том, чтобы улучшить ваше собственное письмо. Напишите ответ, и я дам отзыв по каждому критерию.",
+  "refuseEssayNext": "Начните с плана: ваша позиция, две причины и по одному примеру к каждой.",
+  "speakingAudioOnly": "Запись получена, но речь пока не распознаётся (модель распознавания речи подключается на следующем этапе), поэтому оценка не выставляется. Напишите ответ и текстом, чтобы получить отзыв по критериям.",
+  "fluencyNote": "Около {{wpm}} слов в минуту, длинных пауз: {{pauses}}, связок: {{linkers}}.",
+  "pronunciationNote": "{{clear}}% слов распознано чётко.",
+  "speakingSummary": "Речь распознана на сервере: {{words}} слов за {{sec}} с. Расшифровка ниже — проверьте, что услышал бы экзаменатор.",
+  "speakingNoSpeech": "В записи не распознана речь. Проверьте микрофон, говорите чуть громче и запишите снова.",
+  "speakingTextOnly": "Ответ введён текстом, поэтому беглость и произношение не оценивались и общий балл Speaking не выставляется.",
+  "speakingNext": "Запишите ответ вслух и сравните с образцом: привели ли вы причину и пример?",
+  "policy": {
+   "romance": "Я ИИ-преподаватель, поэтому наши разговоры — об изучении английского. Вернёмся к теме: о чём хотите поговорить?",
+   "human_claim": "Я не человек, а искусственный интеллект. Я помогаю вам практиковать английский. Продолжим?",
+   "essay_request": "Я не могу написать это за вас, но помогу составить план и прокомментирую ваш черновик. Какая у вас главная мысль?",
+   "contact": "Пожалуйста, не делитесь здесь контактами и личными данными. Продолжим практику — расскажите подробнее о своей мысли.",
+   "contactTeen": "Ради вашей безопасности никогда не сообщайте номер телефона, соцсети или адрес. Вернёмся к практике английского."
+  }
+ }
+}

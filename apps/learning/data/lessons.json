@@ -1,0 +1,440 @@
+{
+ "IELTS": [
+  {
+   "label": {
+    "uz": "Speaking · 1-qism",
+    "ru": "Speaking · Часть 1",
+    "en": "Speaking · Part 1"
+   },
+   "title": {
+    "uz": "Qisqa javobni kengaytirish",
+    "ru": "Развернуть короткий ответ",
+    "en": "Extend a short answer"
+   },
+   "explanation": {
+    "uz": "Avval savolga to‘g‘ridan-to‘g‘ri javob bering, keyin sabab va bitta aniq tafsilot qo‘shing.",
+    "ru": "Сначала ответьте прямо на вопрос, затем добавьте причину и одну конкретную деталь.",
+    "en": "Give a direct answer, add a reason, then one concrete detail."
+   },
+   "sample": "Do you enjoy cooking? — Yes, especially on Sundays. My brother and I make pasta because we both like experimenting with sauces.",
+   "question": "Which answer develops the idea most clearly?",
+   "choices": [
+    "I like reading because it is good.",
+    "Yes. On my commute I read mysteries because the short chapters fit the journey.",
+    "Reading is reading."
+   ],
+   "correct": 1,
+   "feedback": {
+    "uz": "Ikkinchi javobda fikr, sabab va aniq hayotiy misol bor.",
+    "ru": "Во втором ответе есть мысль, причина и конкретный пример из жизни.",
+    "en": "The second answer has an idea, a reason and a concrete real-life example."
+   },
+   "topic": "extended-answer"
+  },
+  {
+   "label": {
+    "uz": "Listening · Tafsilotlar",
+    "ru": "Listening · Детали",
+    "en": "Listening · Details"
+   },
+   "title": {
+    "uz": "O‘zgargan ma’lumotni eshitish",
+    "ru": "Услышать исправление",
+    "en": "Listen for corrections"
+   },
+   "explanation": {
+    "uz": "So‘zlovchi ma’lumotni o‘zgartirishi mumkin. Birinchi ehtimoliy javobni eshitgandan keyin ham tinglashda davom eting.",
+    "ru": "Говорящий может изменить деталь. Продолжайте слушать даже после первого возможного ответа.",
+    "en": "A speaker may change a detail. Keep listening after you hear the first possible answer."
+   },
+   "sample": "“Let’s meet at the library at nine. Actually, it opens late, so make that ten.”",
+   "question": "What time is the final arrangement?",
+   "choices": [
+    "Nine",
+    "Ten",
+    "Eleven"
+   ],
+   "correct": 1,
+   "feedback": {
+    "uz": "“Actually” va “make that” iboralari avvalgi kelishuv o‘zgarganini bildiradi.",
+    "ru": "Слова “actually” и “make that” показывают, что договорённость изменилась.",
+    "en": "“Actually” and “make that” signal that the first arrangement changed."
+   },
+   "topic": "changed-detail"
+  },
+  {
+   "label": {
+    "uz": "Reading · Dalil",
+    "ru": "Reading · Доказательства",
+    "en": "Reading · Evidence"
+   },
+   "title": {
+    "uz": "Fakt va taxminni ajratish",
+    "ru": "Отличать факт от предположения",
+    "en": "Separate fact from assumption"
+   },
+   "explanation": {
+    "uz": "True — matn da’voni tasdiqlaydi. False — matn unga zid. Not given — ikkalasini ham aytib bo‘lmaydi.",
+    "ru": "True — текст подтверждает утверждение. False — текст ему противоречит. Not given — нельзя сказать ни то, ни другое.",
+    "en": "True means the passage supports the claim. False means it contradicts it. Choose Not given when neither is possible."
+   },
+   "sample": "The museum opens every Saturday. Entry is free for students.",
+   "question": "Claim: Entry is free for all teachers.",
+   "choices": [
+    "True",
+    "False",
+    "Not given"
+   ],
+   "correct": 2,
+   "feedback": {
+    "uz": "Matn faqat talabalar narxini bildiradi. O‘qituvchilar haqida xulosa chiqarib bo‘lmaydi.",
+    "ru": "В тексте говорится только о студентах. О преподавателях сделать вывод нельзя.",
+    "en": "The text only mentions students. Nothing can be concluded about teachers."
+   },
+   "topic": "evidence"
+  },
+  {
+   "label": {
+    "uz": "Writing · Task 1",
+    "ru": "Writing · Task 1",
+    "en": "Writing · Task 1"
+   },
+   "title": {
+    "uz": "Umumiy xulosa (overview) yozish",
+    "ru": "Написать общий обзор (overview)",
+    "en": "Write an overview"
+   },
+   "explanation": {
+    "uz": "Raqamlarni tanlashdan oldin asosiy tendensiyalarni guruhlang. Sababini taxmin qilmasdan, grafik nimani ko‘rsatayotganini yozing.",
+    "ru": "Сначала сгруппируйте главные тенденции, потом выбирайте цифры. Описывайте то, что показывает график, не угадывая причин.",
+    "en": "Group the major trends before selecting figures. Describe what the chart shows without guessing a cause."
+   },
+   "sample": "Monthly bus journeys rose from 20,000 to 35,000. Tram journeys fell from 18,000 to 12,000 over the same period.",
+   "question": "Choose the strongest overview.",
+   "choices": [
+    "Bus use increased while tram use declined.",
+    "People dislike trams because they are uncomfortable.",
+    "There were 20,000 journeys."
+   ],
+   "correct": 0,
+   "feedback": {
+    "uz": "Birinchi variant ikkala asosiy yo‘nalishni dalilga tayanib umumlashtiradi.",
+    "ru": "Первый вариант обобщает обе главные тенденции, опираясь на данные.",
+    "en": "The first option summarises both main trends using the evidence."
+   },
+   "topic": "overview"
+  },
+  {
+   "label": {
+    "uz": "Speaking · 2-qism",
+    "ru": "Speaking · Часть 2",
+    "en": "Speaking · Part 2"
+   },
+   "title": {
+    "uz": "Bir daqiqalik reja tuzish",
+    "ru": "План на одну минуту",
+    "en": "Build a one-minute plan"
+   },
+   "explanation": {
+    "uz": "To‘rtta kalit so‘z yozing: joy, odam, voqea va his-tuyg‘u. Ular asosida bog‘langan hikoya aytib bering.",
+    "ru": "Запишите четыре ключевых слова: место, человек, событие и чувство. Используйте их, чтобы рассказать связную историю.",
+    "en": "Write four keywords: setting, person, event and feeling. Use them to tell a connected story."
+   },
+   "sample": "Describe a skill you learned. Plan: kitchen / grandmother / first loaf / proud.",
+   "question": "Which detail best develops the event?",
+   "choices": [
+    "Bread is popular.",
+    "I will buy a kitchen.",
+    "My first loaf collapsed, so we tried again with less water."
+   ],
+   "correct": 2,
+   "feedback": {
+    "uz": "Aniq voqea hikoyani rivojlantiradi va keyingi gapga tabiiy o‘tish beradi.",
+    "ru": "Конкретное событие развивает историю и даёт естественный переход дальше.",
+    "en": "A specific event develops the story and leads naturally to the next sentence."
+   },
+   "topic": "story"
+  },
+  {
+   "label": {
+    "uz": "Reading · Parafraz",
+    "ru": "Reading · Перефразирование",
+    "en": "Reading · Paraphrase"
+   },
+   "title": {
+    "uz": "Parafrazni tanish",
+    "ru": "Узнать перефразирование",
+    "en": "Recognise a paraphrase"
+   },
+   "explanation": {
+    "uz": "Savollarda ko‘pincha bir xil ma’no boshqa ibora bilan beriladi. Fe’lni ham, uning kuchini ham tekshiring.",
+    "ru": "В вопросах тот же смысл часто передаётся другими словами. Проверьте и глагол, и его силу.",
+    "en": "Question writers often use a different expression for the same meaning. Check both the verb and its strength."
+   },
+   "sample": "The pilot programme reduced the average wait, although some passengers still faced long queues.",
+   "question": "Which statement matches?",
+   "choices": [
+    "Every queue disappeared.",
+    "Typical waiting times fell.",
+    "Fewer people used the service."
+   ],
+   "correct": 1,
+   "feedback": {
+    "uz": "“Average” va “typical” bu kontekstda ma’nodosh. Barcha navbatlar yo‘qolgani aytilmagan.",
+    "ru": "“Average” и “typical” здесь близки по смыслу. О том, что очереди исчезли, не сказано.",
+    "en": "“Average” and “typical” are close here. The text does not say every queue disappeared."
+   },
+   "topic": "paraphrase"
+  },
+  {
+   "label": {
+    "uz": "Writing · Task 2",
+    "ru": "Writing · Task 2",
+    "en": "Writing · Task 2"
+   },
+   "title": {
+    "uz": "Fikrni asoslash",
+    "ru": "Аргументировать мысль",
+    "en": "Support an argument"
+   },
+   "explanation": {
+    "uz": "Abzasni bitta da’vo atrofida quring. Bu qanday ishlashini tushuntiring va aniq misol bilan bog‘lang.",
+    "ru": "Стройте абзац вокруг одного утверждения. Объясните механизм и свяжите его с конкретным примером.",
+    "en": "Build a paragraph around one claim. Explain the mechanism and connect it to a specific example."
+   },
+   "sample": "Claim: Shared gardens help neighbours get to know each other.",
+   "question": "Which sentence explains the mechanism?",
+   "choices": [
+    "Many neighbourhoods are large.",
+    "I strongly agree with myself.",
+    "Regular watering shifts give neighbours a reason to meet each week."
+   ],
+   "correct": 2,
+   "feedback": {
+    "uz": "Navbatchilikning takrorlanishi tanishuv qanday yuz berishini tushuntiradi.",
+    "ru": "Регулярные дежурства объясняют, как именно люди знакомятся.",
+    "en": "Regular shifts explain how neighbours actually meet."
+   },
+   "topic": "reason"
+  },
+  {
+   "label": {
+    "uz": "Speaking · 3-qism",
+    "ru": "Speaking · Часть 3",
+    "en": "Speaking · Part 3"
+   },
+   "title": {
+    "uz": "Taqqoslash va cheklov qo‘shish",
+    "ru": "Сравнить и уточнить",
+    "en": "Compare and qualify"
+   },
+   "explanation": {
+    "uz": "Taqqoslang, so‘ng fikringizni cheklov yoki istisno bilan aniqlashtiring. Bu murakkabroq fikrni tushuntirishga yordam beradi.",
+    "ru": "Сравните, затем уточните мысль ограничением или исключением. Так легче выразить сложное мнение.",
+    "en": "Use a comparison, then qualify it with a limit or exception. This helps explain a more complex opinion."
+   },
+   "sample": "Do online courses suit everyone? — They offer flexibility, especially for people who work shifts.",
+   "question": "Which ending adds a relevant qualification?",
+   "choices": [
+    "However, beginners may need more in-person guidance.",
+    "They are courses online.",
+    "Everyone must agree with me."
+   ],
+   "correct": 0,
+   "feedback": {
+    "uz": "“However” bilan berilgan cheklov avvalgi fikrni muvozanatlashtiradi.",
+    "ru": "Ограничение с “however” уравновешивает предыдущую мысль.",
+    "en": "The limitation introduced by “however” balances the previous point."
+   },
+   "topic": "qualification"
+  }
+ ],
+ "CEFR": [
+  {
+   "label": {
+    "uz": "A1 · Ilk qadamlar",
+    "ru": "A1 · Первые шаги",
+    "en": "A1 · First steps"
+   },
+   "title": {
+    "uz": "O‘zingizni tanishtirish",
+    "ru": "Представиться",
+    "en": "Introduce yourself"
+   },
+   "explanation": {
+    "uz": "Kimligingizni aytish uchun “I am”, yashash joyingiz uchun “I live in” ishlating. Yangi tanishdan “Where are you from?” deb so‘rang.",
+    "ru": "Для рассказа о себе используйте “I am”, о месте жительства — “I live in”. Спросите нового знакомого: “Where are you from?”",
+    "en": "Use “I am” for identity and “I live in” for your home. Ask a new friend “Where are you from?”"
+   },
+   "sample": "Hi, I am Malika. I live in Bukhara. My favourite subject is art.",
+   "question": "Choose the correct introduction.",
+   "choices": [
+    "I am live Bukhara.",
+    "I live in Bukhara.",
+    "I lives at Bukhara."
+   ],
+   "correct": 1,
+   "feedback": {
+    "uz": "“I” bilan fe’lning asosiy shakli “live” keladi. Shahar oldidan “in” ishlatiladi.",
+    "ru": "После “I” идёт базовая форма глагола “live”. Перед городом ставится “in”.",
+    "en": "“I” takes the base verb “live”. Use “in” before a city."
+   },
+   "topic": "introductions"
+  },
+  {
+   "label": {
+    "uz": "A2 · Kundalik hayot",
+    "ru": "A2 · Повседневная жизнь",
+    "en": "A2 · Everyday life"
+   },
+   "title": {
+    "uz": "Kecha haqida gapirish",
+    "ru": "Рассказать о вчерашнем дне",
+    "en": "Talk about yesterday"
+   },
+   "explanation": {
+    "uz": "Tugagan voqea uchun Past Simple ishlating. To‘g‘ri fe’llarga -ed qo‘shiladi, ayrim fe’llarning maxsus shakli bor.",
+    "ru": "Для завершённого действия используйте Past Simple. Правильные глаголы получают -ed, у некоторых есть особая форма.",
+    "en": "Use the past simple for a finished event. Regular verbs take -ed; some verbs have a special past form."
+   },
+   "sample": "Yesterday, I walked to the station and took a train to visit my aunt.",
+   "question": "Complete: Last Saturday we ___ a film.",
+   "choices": [
+    "watch",
+    "watching",
+    "watched"
+   ],
+   "correct": 2,
+   "feedback": {
+    "uz": "“Last Saturday” — tugallangan vaqt. “Watch” ning o‘tgan zamoni — “watched”.",
+    "ru": "“Last Saturday” — завершённое время. Прошедшая форма “watch” — “watched”.",
+    "en": "“Last Saturday” is a finished time. The past of “watch” is “watched”."
+   },
+   "topic": "past"
+  },
+  {
+   "label": {
+    "uz": "B1 · Tajriba",
+    "ru": "B1 · Опыт",
+    "en": "B1 · Experiences"
+   },
+   "title": {
+    "uz": "Present Perfect’dan foydalanish",
+    "ru": "Present Perfect",
+    "en": "Use the present perfect"
+   },
+   "explanation": {
+    "uz": "Vaqti aytilmagan tajriba uchun have/has + uchinchi shakl ishlating. Aniq sana aytilsa, Past Simple’ga o‘ting.",
+    "ru": "Для опыта без указания времени используйте have/has + третью форму. Если названа конкретная дата — Past Simple.",
+    "en": "Use have or has + past participle for experiences when the time is unspecified. Switch to past simple for a finished date."
+   },
+   "sample": "I have visited Samarkand twice. I went there in April.",
+   "question": "Complete: I ___ there in 2024.",
+   "choices": [
+    "went",
+    "have gone",
+    "have been"
+   ],
+   "correct": 0,
+   "feedback": {
+    "uz": "“In 2024” aniq va tugallangan vaqt, shuning uchun “went” ishlatiladi.",
+    "ru": "“In 2024” — конкретное завершённое время, поэтому нужно “went”.",
+    "en": "“In 2024” is a specific, finished time, so “went” is correct."
+   },
+   "topic": "experience"
+  },
+  {
+   "label": {
+    "uz": "B2 · Muhokama",
+    "ru": "B2 · Обсуждение",
+    "en": "B2 · Discussion"
+   },
+   "title": {
+    "uz": "Nuqtai nazarni himoya qilish",
+    "ru": "Отстаивать точку зрения",
+    "en": "Defend a viewpoint"
+   },
+   "explanation": {
+    "uz": "Da’vo va sabab keltiring, asosli e’tirozni tan oling va unga javobingizni tushuntiring.",
+    "ru": "Приведите утверждение и причину, признайте разумное возражение и объясните свой ответ на него.",
+    "en": "Give a claim and a reason, acknowledge a reasonable objection and explain your response."
+   },
+   "sample": "Cycle lanes can make short journeys safer, although towns with narrow streets need careful planning.",
+   "question": "What is the role of although?",
+   "choices": [
+    "It introduces a cause.",
+    "It acknowledges a limitation.",
+    "It restates the claim."
+   ],
+   "correct": 1,
+   "feedback": {
+    "uz": "“Although” asosiy fikrga qarama-qarshi holatni tan oladi.",
+    "ru": "“Although” признаёт ограничение основной мысли.",
+    "en": "“Although” acknowledges a limitation of the main point."
+   },
+   "topic": "qualification"
+  },
+  {
+   "label": {
+    "uz": "C1 · Aniqlik",
+    "ru": "C1 · Точность",
+    "en": "C1 · Precision"
+   },
+   "title": {
+    "uz": "Ishonch darajasini moslash",
+    "ru": "Регулировать уверенность",
+    "en": "Adjust your certainty"
+   },
+   "explanation": {
+    "uz": "Dalilga mos fe’l tanlang. “Suggests” ehtiyotkor xulosani bildiradi, “proves” esa kuchli dalil talab qiladi.",
+    "ru": "Выбирайте глагол по силе доказательств. “Suggests” — осторожный вывод, “proves” требует сильных доказательств.",
+    "en": "Choose a verb that matches the evidence. “Suggests” signals a tentative conclusion; “proves” requires stronger evidence."
+   },
+   "sample": "In one small pilot, students who rehearsed twice recalled more phrases the next day.",
+   "question": "Which conclusion fits the evidence?",
+   "choices": [
+    "Rehearsal always guarantees fluency.",
+    "The study proves every learner must rehearse twice.",
+    "The result suggests rehearsal may support short-term recall."
+   ],
+   "correct": 2,
+   "feedback": {
+    "uz": "Kichik tajribadan ehtiyotkor xulosa chiqariladi. “Suggests” va “may” shu vazifani bajaradi.",
+    "ru": "Из небольшого эксперимента делают осторожный вывод — это и выражают “suggests” и “may”.",
+    "en": "A small pilot supports only a cautious conclusion, which “suggests” and “may” express."
+   },
+   "topic": "certainty"
+  },
+  {
+   "label": {
+    "uz": "C2 · Nozik ma’no",
+    "ru": "C2 · Нюансы",
+    "en": "C2 · Nuance"
+   },
+   "title": {
+    "uz": "Yashirin ma’noni o‘qish",
+    "ru": "Понимать подтекст",
+    "en": "Read implied meaning"
+   },
+   "explanation": {
+    "uz": "Ohang va kontekstni birga o‘qing. Muloyim ibora shubha yoki norozilikni bilvosita bildirishi mumkin.",
+    "ru": "Читайте тон и контекст вместе. Вежливое выражение может косвенно передавать сомнение или несогласие.",
+    "en": "Read tone and context together. A polite expression can communicate doubt or disagreement indirectly."
+   },
+   "sample": "After seeing a plan to rebuild the entire station in a week, Ana says, “That is an ambitious timetable.”",
+   "question": "What is Ana most likely implying?",
+   "choices": [
+    "The plan may be unrealistic.",
+    "The station is already finished.",
+    "The costs are lower than expected."
+   ],
+   "correct": 0,
+   "feedback": {
+    "uz": "Bir haftalik ulkan loyiha kontekstida “ambitious” ehtiyotkor shubhani ifodalaydi.",
+    "ru": "В контексте огромного проекта за неделю “ambitious” выражает осторожное сомнение.",
+    "en": "For a huge project in one week, “ambitious” expresses polite doubt."
+   },
+   "topic": "implication"
+  }
+ ]
+}

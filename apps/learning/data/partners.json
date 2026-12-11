@@ -1,0 +1,88 @@
+{
+ "partners": [
+  {
+   "id": "p-mateo",
+   "name": "Mateo",
+   "country": "AR",
+   "flag": "🇦🇷",
+   "level": "B2",
+   "goal": "ielts",
+   "interests": [
+    "technology",
+    "sport",
+    "travel"
+   ],
+   "l1": "es",
+   "trustLevel": "T2"
+  },
+  {
+   "id": "p-yuna",
+   "name": "Yuna",
+   "country": "KR",
+   "flag": "🇰🇷",
+   "level": "B1",
+   "goal": "work",
+   "interests": [
+    "art",
+    "food",
+    "music"
+   ],
+   "l1": "ko",
+   "trustLevel": "T1"
+  },
+  {
+   "id": "p-amira",
+   "name": "Amira",
+   "country": "EG",
+   "flag": "🇪🇬",
+   "level": "B2",
+   "goal": "study",
+   "interests": [
+    "books",
+    "science",
+    "technology"
+   ],
+   "l1": "ar",
+   "trustLevel": "T2"
+  },
+  {
+   "id": "p-lucas",
+   "name": "Lucas",
+   "country": "BR",
+   "flag": "🇧🇷",
+   "level": "C1",
+   "goal": "conversation",
+   "interests": [
+    "travel",
+    "food",
+    "movies"
+   ],
+   "l1": "pt",
+   "trustLevel": "T3"
+  },
+  {
+   "id": "p-arjun",
+   "name": "Arjun",
+   "country": "IN",
+   "flag": "🇮🇳",
+   "level": "B1",
+   "goal": "ielts",
+   "interests": [
+    "sport",
+    "technology",
+    "music"
+   ],
+   "l1": "hi",
+   "trustLevel": "T1"
+  }
+ ],
+ "lines": [
+  "Hi! Nice to meet you. Where are you calling from?",
+  "Oh, cool! I’ve never been there. What is it like?",
+  "Interesting. For me, technology helps, but I get distracted by my phone.",
+  "What do you usually do to stay focused when you study?",
+  "That’s a good idea. I might try it this week.",
+  "Are you preparing for IELTS too? Which part is hardest for you?"
+ ],
+ "topics": 6
+}
