@@ -163,3 +163,36 @@ async def test_websocket_origin_rules(settings):
         connected, _ = await comm.connect()
         assert connected is ok, origin
         await comm.disconnect()
+
+
+def test_turn_servers_are_added_and_cached(settings, monkeypatch):
+    """TURN credentials come from the provider's API on the server, are cached, and a failure keeps STUN working."""
+    import io
+    import json as _json
+
+    from apps.live import turn
+
+    calls = []
+
+    def fake_urlopen(request, timeout=0):
+        calls.append(request.full_url)
+        if 'broken' in request.full_url:
+            raise OSError('down')
+        return io.BytesIO(_json.dumps([{'urls': 'turn:relay.example:443?transport=tcp', 'username': 'u', 'credential': 'p'}]).encode())
+
+    monkeypatch.setattr(turn.urllib.request, 'urlopen', fake_urlopen)
+    stun = [{'urls': ['stun:stun.l.google.com:19302']}]
+    settings.SPEAKUP = {**settings.SPEAKUP, 'RTC_ICE_SERVERS': stun, 'TURN_CREDENTIALS_URL': ''}
+    turn.clear_cache()
+    assert turn.ice_servers() == stun and not calls
+
+    settings.SPEAKUP = {**settings.SPEAKUP, 'TURN_CREDENTIALS_URL': 'https://relay.example/api?apiKey=k'}
+    servers = turn.ice_servers()
+    assert servers[0] == stun[0] and servers[1]['urls'].startswith('turn:') and servers[1]['credential'] == 'p'
+    turn.ice_servers()
+    assert len(calls) == 1  # cached
+
+    turn.clear_cache()
+    settings.SPEAKUP = {**settings.SPEAKUP, 'TURN_CREDENTIALS_URL': 'https://broken.example/api'}
+    assert turn.ice_servers() == stun
+    turn.clear_cache()
