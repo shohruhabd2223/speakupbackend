@@ -241,6 +241,9 @@ SPEAKUP = {
     'ALLOW_ROLE_SWITCH': env_bool('ALLOW_ROLE_SWITCH', DEBUG),
     # WebRTC: STUN is enough on most networks; add a TURN server for strict NATs (RTC_ICE_SERVERS as JSON).
     'RTC_ICE_SERVERS': json.loads(env('RTC_ICE_SERVERS', '[{"urls": ["stun:stun.l.google.com:19302", "stun:stun1.l.google.com:19302"]}]')),
+    # TURN relay credentials API (needed between different networks), e.g. Metered / Open Relay:
+    # https://<app>.metered.live/api/v1/turn/credentials?apiKey=...  — see apps/live/turn.py
+    'TURN_CREDENTIALS_URL': env('TURN_CREDENTIALS_URL', ''),
     # AI: rules by default; a real model when ANTHROPIC_API_KEY is set (AI_PROVIDER=auto|heuristic|anthropic).
     'AI_PROVIDER': env('AI_PROVIDER', 'auto'),
     'ANTHROPIC_API_KEY': env('ANTHROPIC_API_KEY'),
