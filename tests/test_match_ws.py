@@ -152,3 +152,14 @@ async def test_video_trust_changed_during_call_counts():
     assert await ws_b.receive_json_from() == {'type': 'video_answer', 'accepted': True}
     assert await ws_a.receive_json_from() == {'type': 'video_answer', 'accepted': True}
     await ws_a.disconnect(); await ws_b.disconnect()
+
+
+async def test_websocket_origin_rules(settings):
+    """Own hosts and the frontend origins in CORS_ALLOWED_ORIGINS may connect; other sites may not."""
+    _, a = await verified_user('+998906665555')
+    settings.CORS_ALLOWED_ORIGINS = ['https://front.example']
+    for origin, ok in [(b'https://front.example', True), (b'http://localhost:5180', True), (b'https://evil.example', False)]:
+        comm = WebsocketCommunicator(application, f'/ws/match/?token={a["access"]}', headers=[(b'origin', origin)])
+        connected, _ = await comm.connect()
+        assert connected is ok, origin
+        await comm.disconnect()
