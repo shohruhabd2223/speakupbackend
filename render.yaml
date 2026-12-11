@@ -51,6 +51,10 @@ services:
         value: "1"
       - key: STT_ENABLED
         value: "0"
+      # TURN relay (ovoz/video har xil tarmoqlar orasida o'tishi uchun): Metered → TURN credentials API havolasi.
+      # Qiymatini Render → Environment bo'limida o'zingiz kiritasiz (maxfiy kalit repo'ga yozilmaydi).
+      - key: TURN_CREDENTIALS_URL
+        sync: false
       - key: POSTGRES_DB
         fromDatabase:
           name: speakup-db
