@@ -41,10 +41,13 @@ def env_list(name: str, default: str = '') -> list[str]:
 
 DEBUG = env_bool('DJANGO_DEBUG', True)
 SECRET_KEY = env('DJANGO_SECRET_KEY', 'dev-only-insecure-key-change-me-0123456789abcdefghij')
-if not DEBUG and (SECRET_KEY.startswith(('dev-only', 'change-me')) or len(SECRET_KEY) < 50):
-    raise RuntimeError('Set a random DJANGO_SECRET_KEY (50+ characters) when DJANGO_DEBUG is off.')
+# 40+ characters: a generated 256-bit key (e.g. Render's generateValue) is 44 characters long.
+if not DEBUG and (SECRET_KEY.startswith(('dev-only', 'change-me')) or len(SECRET_KEY) < 40):
+    raise RuntimeError('Set a random DJANGO_SECRET_KEY (40+ characters) when DJANGO_DEBUG is off.')
 
 ALLOWED_HOSTS = env_list('DJANGO_ALLOWED_HOSTS', 'localhost,127.0.0.1')
+if env('RENDER_EXTERNAL_HOSTNAME'):  # Render.com sets the service's public host name
+    ALLOWED_HOSTS.append(env('RENDER_EXTERNAL_HOSTNAME'))
 
 INSTALLED_APPS = [
     'daphne',  # `manage.py runserver` serves ASGI (HTTP + WebSocket)
