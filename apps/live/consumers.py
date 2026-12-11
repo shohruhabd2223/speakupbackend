@@ -28,6 +28,7 @@ from apps.learning.ai import contains_contact_info, load
 from apps.safety.models import ModerationCase
 from apps.safety.services import blocked_ids, is_live_restricted
 
+from . import turn
 from .models import Call
 
 CFG = settings.SPEAKUP
@@ -276,7 +277,8 @@ class MatchConsumer(AsyncJsonWebsocketConsumer):
         self.partner_channel = event['partner_channel']
         self.partner_profile = event['partner_profile']
         self.demo = None
-        await self.send_json({'type': 'matched', 'session': self._session(event['partner_profile'], event['topic'], rtc={'initiator': event['initiator'], 'ice_servers': CFG['RTC_ICE_SERVERS']})})
+        servers = await asyncio.to_thread(turn.ice_servers)  # STUN + TURN relays (fetched off the event loop)
+        await self.send_json({'type': 'matched', 'session': self._session(event['partner_profile'], event['topic'], rtc={'initiator': event['initiator'], 'ice_servers': servers})})
 
     async def match_relay(self, event):
         await self.send_json(event['payload'])
