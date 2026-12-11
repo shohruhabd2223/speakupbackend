@@ -1,0 +1,80 @@
+# Render.com Blueprint: SpeakUp AI backend (HTTP API + WebSocket jonli suhbat) va PostgreSQL baza.
+# Render → New → Blueprint → shu repo. Natija: https://<xizmat-nomi>.onrender.com/api/v1/
+services:
+  - type: web
+    name: speakup-backend
+    runtime: python
+    plan: free
+    region: frankfurt
+    # Nutqni tanish modeli (faster-whisper) bepul tarif xotirasiga sig'maydi: brauzerning o'zi taniydi
+    buildCommand: >-
+      grep -v faster-whisper requirements.txt > /tmp/requirements.txt &&
+      pip install -r /tmp/requirements.txt "psycopg[binary]>=3.2,<4" &&
+      python manage.py collectstatic --noinput
+    # Daphne: HTTP va WebSocket (/ws/match/) bitta jarayonda
+    startCommand: >-
+      python manage.py migrate --noinput &&
+      python manage.py seed_demo &&
+      daphne -b 0.0.0.0 -p $PORT config.asgi:application
+    healthCheckPath: /api/v1/health/
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: DJANGO_DEBUG
+        value: "0"
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DJANGO_ALLOWED_HOSTS
+        value: localhost
+      - key: DJANGO_TIME_ZONE
+        value: Asia/Tashkent
+      # HTTP → HTTPS yo'naltirishni Render'ning o'zi qiladi
+      - key: SECURE_SSL_REDIRECT
+        value: "0"
+      - key: CORS_ALLOWED_ORIGINS
+        value: https://shohruhabd2223.github.io
+      - key: CSRF_TRUSTED_ORIGINS
+        value: https://shohruhabd2223.github.io
+      # Taqdimot uchun sinov rejimi (SMS kodi ekranda, OneID va to'lov darhol tasdiqlanadi).
+      # Haqiqiy foydalanishda 0 qiling va haqiqiy kalitlarni ulang.
+      - key: OTP_DEV_CODE
+        value: "1"
+      - key: SOCIAL_SANDBOX
+        value: "1"
+      - key: AGE_VERIFICATION_SANDBOX
+        value: "1"
+      - key: PAYMENTS_SANDBOX
+        value: "1"
+      - key: DEMO_PARTNERS
+        value: "1"
+      - key: ALLOW_ROLE_SWITCH
+        value: "1"
+      - key: STT_ENABLED
+        value: "0"
+      - key: POSTGRES_DB
+        fromDatabase:
+          name: speakup-db
+          property: database
+      - key: POSTGRES_USER
+        fromDatabase:
+          name: speakup-db
+          property: user
+      - key: POSTGRES_PASSWORD
+        fromDatabase:
+          name: speakup-db
+          property: password
+      - key: POSTGRES_HOST
+        fromDatabase:
+          name: speakup-db
+          property: host
+      - key: POSTGRES_PORT
+        fromDatabase:
+          name: speakup-db
+          property: port
+
+databases:
+  - name: speakup-db
+    plan: free
+    region: frankfurt
+    databaseName: speakup
+    user: speakup
